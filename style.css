@@ -1,0 +1,323 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@font-face {
+        font-family: georgia ;
+        src: url("georgia.ttf");
+}
+ .header{
+    width: 100%;
+    height: 70px;
+    background-color:#f0f0f0;
+    border-bottom: 1px transparent rgb(121, 120, 120);
+}
+.nav{
+    width: 80%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+ul{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+ul li a{
+    color: #000000;
+    text-decoration: none;
+    transition: 0.4s all ease;
+}
+ul li a:hover{
+    color: rgb(255, 255, 255);
+}
+a {
+    font-size: 20px;
+    font-family: 'Lato', sans-serif;
+    color: black;
+    text-decoration: none;
+    transition: 0.4s all ease;
+}
+a:hover{
+    color: cornflowerblue;
+}
+.number_conteiner{
+    width: 160px;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    color: rgb(3, 3, 3);
+}
+.button{
+    font-family: "Lato", sans-serif;
+    display: flex;
+    justify-content: start;
+    align-items: flex-end;
+    width: 160px;
+    color: rgb(0, 0, 0);
+}
+.FirstBlock{
+    background-image: url(BG.jpg);
+}
+.button div a{
+    transition: 0.2s all ease;
+}
+.button div a:hover{
+    color: rgb(0, 255, 149);
+}
+.button1{
+    font-family: "Lato", sans-serif;
+    width: 135px;
+    height: 35px;
+    background-color: rgb(109, 175, 125);
+}
+.button2{
+    width: 150px;
+    height: 50px;
+    color: rgb(44, 207, 29);
+}
+.firstBlock{
+    background-image: url(BG.jpg)
+}
+.firstBlock{
+    width: 100%;
+    height: 750px;
+    border-top: 2px dashed white;
+    background-color: #177165;
+    display: flex;
+    justify-content: center;
+}
+.left h1{
+    font-size: 60px;
+    color: rgb(46, 138, 54);
+}
+.left{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: start;
+}
+p{
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    color: #1f1f1f;
+}
+.p1{
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    color: #1f1f1f;
+}
+.section2{
+    width: 100%;
+    height: 1600px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+}
+.section2_container{
+    width: 80%;
+    height: 330px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.How{
+    padding-top: 150px;
+    width: 80%;
+    font-size: 24px;
+    display: flex;
+}
+.section2_container{
+    h2{
+        font-family: georgia,sans-serif;
+        color: #086d19;
+        font-size: 50px;
+    }
+}
+.Second{
+    p{
+        font-family: "Lato", sans-serif;
+        margin-top: 25px;
+    }
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+    
+}
+.card1{
+    
+    position: relative;
+}
+.card2{
+    margin-top: 270px;
+}
+.card3{
+    margin-top: 50px;
+}
+.TEXT{
+font-family: georgia,sans-serif;
+font-weight: 700;
+font-size: 30px;
+line-height: 45px;
+text-align: center;
+color: black;
+padding-top: 55px;
+padding-bottom: 55px;
+
+}
+.number{
+    color: green;
+    font-size: 70px;
+}
+.kartinka{
+    margin-top: 12px;
+
+}
+.section3{
+    background-color: #245852;
+    width: 100%;
+    height: 922px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section3_container{
+    height: 515px;
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.textt{
+     color: white;
+    font-size: 25px;
+    height: 330px;
+     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.textt h1{
+    font-size: 50px;
+    color: white;
+    line-height: 1.5;
+}
+.textt button{
+    height: 65px;
+    width: 240px;
+}
+.texttt{
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+  font-weight: 10;
+  font-style: normal;
+  margin-top: 35px;
+  margin-left: 300px;
+}
+.button3{
+    
+    font-size: 15px;
+    margin-top: 35px;
+    width: 165px;
+    height: 50px;
+    margin-left: 300px;
+    color: white;
+    background-color: #01996D;
+}
+.video{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    height: 400px;
+    margin-top: 150px;
+    margin-bottom: 150px;
+    margin-right: 270px;
+}
+.section4{
+    width: 100%;
+    height: 922px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section4_img{
+    margin: 0 100px;
+    background-color:#CCEBE2;
+    width: 640px;
+    height: 570px;
+    display: flex;
+    justify-content: center;
+}
+.knopka button{
+    background-color: #01996D;
+    color: white;
+    width: 165px;
+    height: 50px;
+    margin-left: 57%;
+    margin-top: 30px;
+}
+.YouTell{
+    font-family: georgia,sans-serif;
+    color: #177164;
+    display: flex;
+    justify-content: end;
+    font-size: 22px;
+    width: 83%;
+    margin-top: 20px;
+}
+.everyone{
+    font-family: "Lato", sans-serif;
+    display: flex;
+    justify-content: end;
+    font-weight: 10;
+    font-style: normal;
+    width: 79%;
+    margin-top: 30px;
+}
+.section5{
+    background-color: #245852;
+    width: 100%;
+    height: 654px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section5_container{
+    color: white;
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.section5_container a{
+    color: white;
+}
+.section5_container ul{
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-grow: 1;
+    list-style: none;
+}
+.section5_container p{
+    font-size: 40px;
+    font-family: 'avenirlt_roman', sans-serif;
+    font-weight: bold;
+}
